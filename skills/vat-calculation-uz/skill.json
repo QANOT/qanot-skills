@@ -1,0 +1,11 @@
+{
+  "name": "vat-calculation-uz",
+  "description": "O'zbekiston QQS hisoblash — invoice, narx ichidan ajratish, narxga qo'shish",
+  "version": "1.0.0",
+  "author": "sirliboyev",
+  "category": "finance",
+  "tags": ["uzbekistan", "vat", "qqs", "soliq", "invoice"],
+  "tier": "official",
+  "min_qanot_version": "2.0.0",
+  "license": "MIT"
+}

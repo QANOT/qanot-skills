@@ -1,0 +1,11 @@
+{
+  "name": "shartnoma-tuzish-uz",
+  "description": "O'zbekcha biznes shartnoma loyihasi — oldi-sotdi, xizmat, ijara, DOCX",
+  "version": "1.0.0",
+  "author": "sirliboyev",
+  "category": "legal",
+  "tags": ["uzbekistan", "contract", "shartnoma", "legal"],
+  "tier": "official",
+  "min_qanot_version": "2.0.0",
+  "license": "MIT"
+}

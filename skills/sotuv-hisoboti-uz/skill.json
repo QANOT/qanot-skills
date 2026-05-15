@@ -1,0 +1,11 @@
+{
+  "name": "sotuv-hisoboti-uz",
+  "description": "Davr bo'yicha sotuv hisoboti — jami, top mahsulot, o'sish, DOCX/Sheets",
+  "version": "1.0.0",
+  "author": "sirliboyev",
+  "category": "business",
+  "tags": ["uzbekistan", "sales", "hisobot", "report"],
+  "tier": "official",
+  "min_qanot_version": "2.0.0",
+  "license": "MIT"
+}
