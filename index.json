@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-15T19:24:08Z",
+  "registry": "qanot-skills",
+  "skills": [
+    {
+      "name": "shartnoma-tuzish-uz",
+      "description": "O'zbekcha biznes shartnoma loyihasi — oldi-sotdi, xizmat, ijara, DOCX",
+      "version": "1.0.0",
+      "author": "sirliboyev",
+      "category": "legal",
+      "tags": [
+        "uzbekistan",
+        "contract",
+        "shartnoma",
+        "legal"
+      ],
+      "tier": "official",
+      "min_qanot_version": "2.0.0",
+      "license": "MIT",
+      "git_url": "https://github.com/QANOT/qanot-skills.git",
+      "subdir": "skills/shartnoma-tuzish-uz",
+      "commit": "68bcd62533f8a8d2c78368cb450bcb6f236a0470",
+      "sha256": "888b06844aaa21899ca08c6c11253c547ff50e7a81a80e856ce4555e07d5be47"
+    },
+    {
+      "name": "sotuv-hisoboti-uz",
+      "description": "Davr bo'yicha sotuv hisoboti — jami, top mahsulot, o'sish, DOCX/Sheets",
+      "version": "1.0.0",
+      "author": "sirliboyev",
+      "category": "business",
+      "tags": [
+        "uzbekistan",
+        "sales",
+        "hisobot",
+        "report"
+      ],
+      "tier": "official",
+      "min_qanot_version": "2.0.0",
+      "license": "MIT",
+      "git_url": "https://github.com/QANOT/qanot-skills.git",
+      "subdir": "skills/sotuv-hisoboti-uz",
+      "commit": "68bcd62533f8a8d2c78368cb450bcb6f236a0470",
+      "sha256": "ccfbbc550aa301ee4680b313a50b658142213056202e9ee568b71a2fdad2db92"
+    },
+    {
+      "name": "vat-calculation-uz",
+      "description": "O'zbekiston QQS hisoblash — invoice, narx ichidan ajratish, narxga qo'shish",
+      "version": "1.0.0",
+      "author": "sirliboyev",
+      "category": "finance",
+      "tags": [
+        "uzbekistan",
+        "vat",
+        "qqs",
+        "soliq",
+        "invoice"
+      ],
+      "tier": "official",
+      "min_qanot_version": "2.0.0",
+      "license": "MIT",
+      "git_url": "https://github.com/QANOT/qanot-skills.git",
+      "subdir": "skills/vat-calculation-uz",
+      "commit": "68bcd62533f8a8d2c78368cb450bcb6f236a0470",
+      "sha256": "d9cf6543fa49005226d16abd82a9427d4de22988a1d92ceb6d45d5ba217a1a90"
+    }
+  ]
+}

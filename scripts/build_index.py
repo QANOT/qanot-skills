@@ -47,16 +47,18 @@ def _git_commit() -> str:
 
 
 def _content_hash(skill_dir: Path) -> str:
-    """Same algorithm as qanot.skills.registry.compute_skill_hash so the
-    value the CI stamps matches what the client recomputes on install.
-    Excludes skill.json (registry metadata, not part of the bundle the
-    client installs) and any .git.
+    """Hash the CANONICAL install artifact = the default (no-scripts)
+    bundle. Must match qanot.skills.registry.compute_skill_hash applied
+    to a default `qanot skill install` (which strips .git, skill.json,
+    and scripts/). `--with-scripts` installs a different artifact and
+    deliberately skip the integrity match on the client side.
     """
     hasher = hashlib.sha256()
     files = sorted(
         f for f in skill_dir.rglob("*")
         if f.is_file()
         and ".git" not in f.parts
+        and "scripts" not in f.parts
         and f.name not in ("skill.json", "skills.lock.json")
     )
     for fpath in files:
