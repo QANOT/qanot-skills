@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-05-15T19:24:08Z",
+  "generated_at": "2026-05-15T19:26:55Z",
   "registry": "qanot-skills",
   "skills": [
     {
@@ -20,7 +20,7 @@
       "license": "MIT",
       "git_url": "https://github.com/QANOT/qanot-skills.git",
       "subdir": "skills/shartnoma-tuzish-uz",
-      "commit": "68bcd62533f8a8d2c78368cb450bcb6f236a0470",
+      "commit": "23197d39c9b41acd1b504d82c595c55cb2e4f82a",
       "sha256": "888b06844aaa21899ca08c6c11253c547ff50e7a81a80e856ce4555e07d5be47"
     },
     {
@@ -40,7 +40,7 @@
       "license": "MIT",
       "git_url": "https://github.com/QANOT/qanot-skills.git",
       "subdir": "skills/sotuv-hisoboti-uz",
-      "commit": "68bcd62533f8a8d2c78368cb450bcb6f236a0470",
+      "commit": "23197d39c9b41acd1b504d82c595c55cb2e4f82a",
       "sha256": "ccfbbc550aa301ee4680b313a50b658142213056202e9ee568b71a2fdad2db92"
     },
     {
@@ -61,7 +61,7 @@
       "license": "MIT",
       "git_url": "https://github.com/QANOT/qanot-skills.git",
       "subdir": "skills/vat-calculation-uz",
-      "commit": "68bcd62533f8a8d2c78368cb450bcb6f236a0470",
+      "commit": "23197d39c9b41acd1b504d82c595c55cb2e4f82a",
       "sha256": "d9cf6543fa49005226d16abd82a9427d4de22988a1d92ceb6d45d5ba217a1a90"
     }
   ]

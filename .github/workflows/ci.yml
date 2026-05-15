@@ -1,0 +1,47 @@
+name: validate-and-build-index
+
+# On every PR: validate each skill (spec + security scan) and regenerate
+# index.json + INDEX.md, then commit the regenerated files back to the PR
+# branch so contributors never hand-edit the index. On push to main: same,
+# committed straight to main so `qanot skill update` sees fresh entries.
+
+on:
+  pull_request:
+    paths: ["skills/**", "scripts/build_index.py"]
+  push:
+    branches: [main]
+    paths: ["skills/**", "scripts/build_index.py"]
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history so `git rev-parse HEAD` stamps the real commit.
+          fetch-depth: 0
+          ref: ${{ github.head_ref || github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install qanot (spec + guard for validation/scan)
+        run: pip install --quiet qanot
+
+      - name: Build index (validates + scans; fails on DANGEROUS)
+        run: python3 scripts/build_index.py
+
+      - name: Commit regenerated index back to the branch
+        run: |
+          if git diff --quiet index.json INDEX.md; then
+            echo "index unchanged"
+            exit 0
+          fi
+          git config user.name  "qanot-ci"
+          git config user.email "ci@qanot.local"
+          git add index.json INDEX.md
+          git commit -m "ci: regenerate index.json + INDEX.md"
+          git push
